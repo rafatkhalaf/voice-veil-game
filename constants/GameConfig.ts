@@ -71,20 +71,21 @@ export const COLORS = {
   error: '#ef4444',
 };
 
+// Sound effects will be loaded dynamically
 export const SOUND_EFFECTS = {
-  footsteps: require('@/assets/sounds/footsteps.mp3'),
-  monsterGrowl: require('@/assets/sounds/monster_growl.mp3'),
-  monsterAttack: require('@/assets/sounds/monster_attack.mp3'),
-  voiceActivate: require('@/assets/sounds/voice_activate.mp3'),
-  lightReveal: require('@/assets/sounds/light_reveal.mp3'),
-  powerupCollect: require('@/assets/sounds/powerup_collect.mp3'),
-  doorOpen: require('@/assets/sounds/door_open.mp3'),
-  gameOver: require('@/assets/sounds/game_over.mp3'),
-  victory: require('@/assets/sounds/victory.mp3'),
+  footsteps: 'footsteps.mp3',
+  monsterGrowl: 'monster_growl.mp3',
+  monsterAttack: 'monster_attack.mp3',
+  voiceActivate: 'voice_activate.mp3',
+  lightReveal: 'light_reveal.mp3',
+  powerupCollect: 'powerup_collect.mp3',
+  doorOpen: 'door_open.mp3',
+  gameOver: 'game_over.mp3',
+  victory: 'victory.mp3',
 };
 
 export const MUSIC_TRACKS = {
-  menuTheme: require('@/assets/sounds/menu_theme.mp3'),
-  ambientCave: require('@/assets/sounds/ambient_cave.mp3'),
-  tensionHigh: require('@/assets/sounds/tension_high.mp3'),
+  menuTheme: 'menu_theme.mp3',
+  ambientCave: 'ambient_cave.mp3',
+  tensionHigh: 'tension_high.mp3',
 };
